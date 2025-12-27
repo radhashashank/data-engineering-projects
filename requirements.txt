@@ -1,0 +1,31 @@
+# ----------------------------
+# Apache Airflow
+# ----------------------------
+apache-airflow==2.8.0
+apache-airflow-providers-databricks==6.5.0
+apache-airflow-providers-common-sql==1.10.0
+
+# ----------------------------
+# Databricks & Spark
+# ----------------------------
+databricks-sql-connector==2.9.3
+pyspark==3.5.0
+
+# ----------------------------
+# dbt (Databricks adapter)
+# ----------------------------
+dbt-core==1.7.9
+dbt-databricks==1.7.6
+
+# ----------------------------
+# SQL & Data Tools
+# ----------------------------
+sqlalchemy==1.4.52
+psycopg2-binary==2.9.9
+
+# ----------------------------
+# Utilities
+# ----------------------------
+python-dotenv==1.0.1
+requests==2.31.0
+pandas==2.1.4

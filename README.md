@@ -22,3 +22,5 @@ Raw → Bronze → Silver → Gold → dbt → Analytics
    docker-compose up
 2. Trigger DAG: `full_data_pipeline`
 3. Run dbt models
+
+Dependency management using pinned versions for Airflow, dbt, PySpark, and Databricks SDK to ensure production stability.

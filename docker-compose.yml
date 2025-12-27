@@ -1,0 +1,12 @@
+services:
+  airflow:
+    image: apache/airflow:2.8.0
+    volumes:
+      - ./airflow:/opt/airflow
+    environment:
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+    command: >
+      bash -c "
+      pip install -r /opt/airflow/requirements.txt &&
+      airflow standalone
+      "
